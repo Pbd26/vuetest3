@@ -5,10 +5,11 @@ import { ref } from 'vue'   // 4.to initialize reactive data
 import {reactive} from 'vue' // 4. to initialize reactive data (objects)
 import {useStore} from 'vuex'
 
+//Relativo a reactividad declarativa
 const count = ref(0)
 const reactiveObj = reactive({ count: 0 }) // 4. reactive object
 
-
+//Relativo al Store
 const store = useStore()
 
 //Puede tomar un segundo argumento (payload)
@@ -25,7 +26,7 @@ function substractToEstado(){
 </script>
 
 <template>
-<!-- Este fragmento trata de reactividad no declarativa -->
+<!-- Este fragmento trata de reactividad  declarativa -->
 <div class="main-wrapper">
   <h3>Test Component ref / reactive </h3>
   <div>{{ count }}</div>
@@ -36,7 +37,9 @@ function substractToEstado(){
     <button @click="reactiveObj.count++">Increment reactive</button>
   </div>
 
+  <!-- Manejo de datos via store -->
   <div>
+
     <p>{{ store.state.nombre }}</p>
     <p>
         Store data:  ** {{store.state.estado }} **

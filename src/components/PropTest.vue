@@ -51,9 +51,13 @@ inheritAttrs: false,
 
 .holder-wrapper{
     margin: 10px;
+    padding: 3px;
+    border: 1px solid #c3c3c3;
+    border-radius: 5px;
 }
 
 .card {
+background-color: #3d3d3d;
 border: 1px solid #e2e2e2;
 border-radius: 8px;
 padding: 20px;

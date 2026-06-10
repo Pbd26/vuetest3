@@ -8,6 +8,7 @@ import PropTest from './components/PropTest.vue'
 import AsyncElement from './components/AsyncElement.vue'
 import VariableComponent from './components/VariableComponent.vue'
 import AsyncComponent from './components/AsyncComponent.vue'
+import ImperativeCounter from './components/ImperativeCounter.vue'
 
 
 /* Se inyecta estilo via HOC (podría ser cualquier funcionalidad (auth, loading states, error manage, etc... )) */
@@ -29,6 +30,8 @@ const StyledComponent = withStyles(TestComponent, {
 <template>
 <div>
   <!-- Este componente trata de reactividad no declarativa -->
+  <ImperativeCounter/>
+  <!-- Este componente trata de reactividad declarativa -->
   <TestComponent />
   <!-- Este componente trata uso de  HOC -->
   <StyledComponent />
@@ -45,20 +48,21 @@ const StyledComponent = withStyles(TestComponent, {
    <!-- Si se descomenta el componente con el atributo requerido, el warning desparece -->
    <PropTest  requerido="instancia para descomentar y ver warning" title="ola"/>
   <!--  <PropTest  /> -->
-    <PropTest requerido="instancia con slot rellenado"  style="color: yellow; background-color: red; font-size: 50px; letter-spacing: 20px;">
-      <p>Texto dentro de slot</p>
-       <p>Texto dentro de slot</p>
-        <p>Texto dentro de slot</p>
-         <p>Texto dentro de slot</p>
-          <p>Texto dentro de slot</p>
-
-    </PropTest>
-    <PropTest  requerido="instancia Componente A customizado" style="background-color: green; font-size: 2rem;"/>
+  <PropTest requerido="instancia con slot rellenado"  style="color: yellow; background-color: red; font-size: 50px; letter-spacing: 20px;">
+    <p>Texto dentro de slot</p>
+    <p>Texto dentro de slot</p>
+    <p>Texto dentro de slot</p>
+    <p>Texto dentro de slot</p>
+    <p>Texto dentro de slot</p>
+  </PropTest>
+  
+  <PropTest  requerido="instancia Componente A customizado" style="background-color: green; font-size: 2rem;"/>
 
   <AsyncElement />
 
   <VariableComponent/>
 
   <AsyncComponent/>
+
 </div>
 </template>

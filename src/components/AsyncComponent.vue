@@ -25,14 +25,14 @@ export default {
      // Podría importar componentes y/o animaciones para manejar la carga y error, pero quise hacer algo más rápido.
       loadingComponent: {
         render() {
-          return h('div', { class: 'spinner-text' }, 'Cargando datos...')
+          return h('div', { class: 'spinner-text', style:{padding: '20px', fontSize: '30px', backgroundColor: '#ddd', color: '#333', margin:'10px', borderRadius: '5px'} },  'Cargando datos...')
         }
       },
       delay: 200,
 
       errorComponent: {
         render() {
-          return h('p', { style: 'color: red;' }, 'Error al cargar el fragmento.')
+          return h('p', { style: 'color: red; padding: 20px; background-color: #ddd; margin: 10px; font-size: 20px; border-radius: 5px' }, 'Error al cargar el fragmento.')
         }
       },
       timeout: 3000

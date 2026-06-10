@@ -44,6 +44,7 @@ class CardHolder extends HTMLElement {
       grid-column: 1 / -1;
       justify-self: center;
     }
+
       </style>
       ${title ? `<h2>${title}</h2>` : ''}
       <div class="grid">
@@ -72,3 +73,5 @@ Exclusion from component resolution via compilerOptions.isCustomElement.
         }
 
 */
+
+//Este componente se podría usar tanto en vue como en un fichero html desde que se incorpore el script en el fichero html (y el fichero js en la carpeta del proyecto), se puede usar y funciona (necesita ajustes de CSS)

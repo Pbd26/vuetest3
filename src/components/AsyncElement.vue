@@ -1,18 +1,15 @@
 <!-- Variables computadas asincronas -->
  <!-- /* EXCEL 9, 16 */ -->
-
-
  <script setup>
 import {computed, ref} from 'vue'
 import {computedAsync} from '@vueuse/core'
-
 
 /* 
 Tipo de indicadores:
 
 [uf, ivp, dolar, dolar_intercambio, euro, ipc, utm, imacec, tpm, libra_cobre, tasa_desempleo, bitcoin] */
 
-const tipo_indicador = 'euro';
+const tipo_indicador = 'dolar';
 const urlTest = `https://mindicador.cl/api/${tipo_indicador}`;
 
 //variable computada ascincrona declarada, con fallback null

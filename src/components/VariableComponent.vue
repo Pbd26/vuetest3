@@ -21,8 +21,19 @@ ComponentA, ComponentB, ComponentC
 </script>
 
 <template>
-    <component :is="comp" />
+<div class="variable-wrapper">
+        <component :is="comp" />
     <button @click="comp='ComponentA'">A</button>
     <button @click="comp='ComponentB'">B</button>
     <button @click="comp='ComponentC'">C</button>
+</div>
 </template>
+
+<style>
+.variable-wrapper{
+    background-color: #3d3d3d;
+    margin: 10px;
+    padding: 4rem 1rem;
+    border-radius: 5px;
+}
+</style>
